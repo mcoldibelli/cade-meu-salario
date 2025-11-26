@@ -1,0 +1,33 @@
+{
+  "manifest_version": 2,
+  "name": "Cadê Meu Salário?",
+  "version": "1.0.0",
+  "description": "Mostra quantas horas você precisa trabalhar para comprar aquilo que você não precisa",
+  "permissions": ["storage", "<all_urls>"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "price-to-hours@extension.local",
+      "strict_min_version": "57.0"
+    }
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
